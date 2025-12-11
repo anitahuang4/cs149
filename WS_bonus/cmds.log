@@ -1,0 +1,16 @@
+ 1006  rm -rf .git\n
+ 1007  mkdir cs149\n
+ 1008  cd cs149\n
+ 1009  git init\n
+ 1010  git remote add origin https://github.com/anitahuang4/cs149.git\n
+ 1011  ls
+ 1012  mkdir WS_bonus\n
+ 1013  cd WS_bonus\n
+ 1014  curl -L -o out.pdf https://tinyurl.com/yy94jltt\n
+ 1015  /Users/anitahuang/Desktop/cs149/WS_bonus\n
+ 1016  /Users/anitahuang/Desktop/cs149\n
+ 1017  Initialized empty Git repository in /Users/anitahuang/Desktop/cs149/.git/\n
+ 1018  /Users/anitahuang/Desktop/cs149/WS_bonus\n
+ 1019  out.pdf\n
+ 1020  pwd
+ 1021  ls -latr\n
