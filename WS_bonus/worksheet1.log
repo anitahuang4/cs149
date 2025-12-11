@@ -1,0 +1,16 @@
+  985  docker run -it --rm -v ~/xv6-labs-2023:/xv6 skytreader/xv6-riscv make qemu\n
+  986  docker run --privileged -it --rm -v ~/xv6-labs-2023:/xv6 skytreader/xv6-riscv make qemu\n
+  987  nano Dockerfile\n
+  988  docker build -t xv6-image .\n
+  989  docker run -it --rm -v ~/xv6-labs-2023:/xv6 xv6-image make qemu\n
+  990  docker run -it --rm -v ~/xv6-labs-2023:/xv6 xv6-image make TOOLPREFIX=riscv64-linux-gnu- qemu\n
+  991  docker run --privileged -it --rm -v ~/xv6-labs-2023:/xv6 xv6-image make TOOLPREFIX=riscv64-linux-gnu- qemu\n
+  992  find . -name "*.d" -delete\n
+  993  docker run -it --rm -v ~/xv6-labs-2023:/xv6 xv6-image make TOOLPREFIX=riscv64-linux-gnu- clean\n
+  994  docker run -it --rm -v ~/xv6-labs-2023:/xv6 xv6-image make TOOLPREFIX=riscv64-linux-gnu- qemu\n
+  995  cd ~/xv6-labs-2023/user\n
+  996  nano sleep.c\n
+  997  cd ~/xv6-labs-2023\n
+  998  nano Makefile\n
+  999  docker run -it --rm -v ~/xv6-labs-2023:/xv6 xv6-image make TOOLPREFIX=riscv64-linux-gnu- clean\n
+ 1000  docker run -it --rm -v ~/xv6-labs-2023:/xv6 xv6-image make TOOLPREFIX=riscv64-linux-gnu- qemu\n
